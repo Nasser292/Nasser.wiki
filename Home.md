@@ -1,0 +1,2 @@
+Welcome to the Nasser wiki!
+Jamal Juma Nasser was born on 7/NOVEMBER/1989.The first born son to Nasser Juma and Amina Nasser,He was born in Nairobi  and thereafter schooled in Western part of Kenya(Mumias). Born from a humble background from an accountant dad and midwife mum.He is a graduate  in Computer Science(IT) at International University Of Africa(Khartoum)  
